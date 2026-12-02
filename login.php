@@ -64,21 +64,15 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                         <div class="alert alert-danger"><?php echo $error; ?></div>
                     <?php } ?>
 
-                    <div class="bg-sage rounded p-3 mb-4 small">
-                        <strong>Sample Demo Accounts:</strong><br>
-                        Player: <code>mirai@courtside.com</code> / <code>player123</code><br>
-                        Manager: <code>manager@courtside.com</code> / <code>manager123</code>
-                    </div>
-
                     <form action="login.php" method="POST">
                         <div class="mb-3">
                             <label class="form-label fw-bold">Email Address</label>
-                            <input type="email" name="email" class="form-control" value="mirai@courtside.com" required>
+                            <input type="email" name="email" class="form-control" placeholder="you@example.com" required>
                         </div>
 
                         <div class="mb-3">
                             <label class="form-label fw-bold">Password</label>
-                            <input type="password" name="password" class="form-control" placeholder="player123" required>
+                            <input type="password" name="password" class="form-control" placeholder="Enter your password" required>
                         </div>
 
                         <button type="submit" class="btn btn-club w-100">Login</button>

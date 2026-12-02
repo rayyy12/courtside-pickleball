@@ -37,13 +37,6 @@ $res_open = sqlsrv_query($conn, $sql_open);
                     <a href="courts.php" class="btn btn-club btn-lg">Browse Courts</a>
                     <a href="open_play.php" class="btn btn-terracotta btn-lg">View Open Plays</a>
                 </div>
-                <?php if (!isset($_SESSION['user_id'])) { ?>
-                    <div class="mt-3 small text-secondary">
-                        Demo Login &mdash; <strong>Player:</strong> <code>mirai@courtside.com</code> / <code>player123</code> &bull;
-                        <strong>Manager:</strong> <code>manager@courtside.com</code> / <code>manager123</code>
-                        (<a href="login.php" class="text-club fw-bold">Login Now</a>)
-                    </div>
-                <?php } ?>
             </div>
             <div class="col-12 col-lg-5 text-center">
                 <img src="images/hero_court.jpg" alt="Pickleball court net and paddle" class="hero-banner-img rounded shadow">
