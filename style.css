@@ -1,0 +1,104 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: #FAF8F5;
+    color: #1F2933;
+}
+
+/* Club Forest Green & Warm Sand theme */
+.bg-club {
+    background-color: #1B4332;
+    color: #FFFFFF;
+}
+
+.bg-sage {
+    background-color: #E9F2EC;
+}
+
+.text-club {
+    color: #1B4332;
+}
+
+.badge-terracotta {
+    background-color: #D96B43;
+    color: #FFFFFF;
+}
+
+.badge-sage {
+    background-color: #E9F2EC;
+    color: #1B4332;
+    border: 1px solid #B7D1C1;
+}
+
+/* Buttons */
+.btn-club {
+    background-color: #1B4332;
+    color: #FFFFFF;
+    border: none;
+}
+
+.btn-club:hover {
+    background-color: #143325;
+    color: #FFFFFF;
+}
+
+.btn-terracotta {
+    background-color: #D96B43;
+    color: #FFFFFF;
+    border: none;
+}
+
+.btn-terracotta:hover {
+    background-color: #BF5934;
+    color: #FFFFFF;
+}
+
+/* Cards & Images */
+.card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1) !important;
+}
+
+.card-img-fixed {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.hero-banner-img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+}
+
+.avatar-img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #1B4332;
+}
+
+/* Styled table header (Lab 7 reference) */
+.table-club thead th {
+    background-color: #1B4332;
+    color: #FFFFFF;
+    border-color: #1B4332;
+}
+
+/* Receipt container */
+.receipt-card {
+    max-width: 560px;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    border: 2px solid #1B4332;
+    border-radius: 8px;
+    padding: 24px;
+}
